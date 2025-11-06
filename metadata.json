@@ -1,0 +1,5 @@
+{
+  "name": "Church Member Connect",
+  "description": "A member-facing app for a church community. View events, share testimonies, submit prayer requests, access sunday school lessons, and manage your giving.",
+  "requestFramePermissions": []
+}
